@@ -1,0 +1,5 @@
+from plots.death_rate_plot import death_rate_figure
+from plots.excess_death_rate_plot import excess_death_rate_figure
+from plots.death_barplot import death_block_barplot_figure, death_subregion_barplot_figure
+from plots.excess_death_barplot import excess_death_block_barplot_figure, excess_death_subregion_barplot_figure
+from plots.subregions import subregions_figure
